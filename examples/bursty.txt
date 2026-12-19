@@ -1,0 +1,6 @@
+10 jobs | fair quantum 2 | times in ticks
+Policy       Busy    End     Util    P50    P95    P99    Max  Max resp     Jain
+fifo           36     47   76.60%      9     14     14     14        14   0.8534
+  Service before tick 24: api=4, etl=10, search=5
+fair           36     47   76.60%      7     15     15     15        15   0.8534
+  Service before tick 24: api=4, etl=10, search=5

@@ -1,0 +1,11 @@
+id,tenant,arrival,service
+a1,etl,0,6
+a2,etl,0,4
+b1,api,1,2
+b2,api,1,2
+c1,search,1,5
+b3,api,30,3
+a3,etl,30,10
+c2,search,31,2
+c3,search,31,1
+b4,api,32,1

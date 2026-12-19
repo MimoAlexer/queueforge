@@ -1,0 +1,6 @@
+id,tenant,arrival,service
+big,batch,0,100
+b2,batch,0,20
+ping,interactive,0,3
+read,interactive,2,2
+sync,backup,3,6
